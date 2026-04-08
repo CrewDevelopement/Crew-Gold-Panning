@@ -11,6 +11,8 @@ Free gold panning script for the qbcore community, join my discord for more!
 - qb-inventory or ox_inventory support
 - Optional ox_lib notifications/progress
 
+## Preview COMING SOON
+
 ## Supported Setups
 ### QBCore setup
 - qb-core
