@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crew Gold Refinery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div id="wrap" class="hidden">
+    <div class="panel">
+      <div class="header">
+        <div>
+          <div class="eyebrow">Crew Development</div>
+          <div class="title">Gold Refinery</div>
+        </div>
+        <button id="close" aria-label="Close">✕</button>
+      </div>
+
+      <div class="stats">
+        <div class="chip">Gravel: <span id="gravel">0</span></div>
+        <div class="chip">Flakes: <span id="flakes">0</span></div>
+        <div class="chip">Nuggets: <span id="nugget">0</span></div>
+        <div class="chip">Bars: <span id="bar">0</span></div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="section">
+        <div class="row">
+          <div class="label">Flakes → Nuggets</div>
+          <div class="hint"><span id="flakesPerNugget">10</span> flakes per nugget</div>
+        </div>
+        <div class="control">
+          <input id="makeNuggets" type="range" min="0" max="0" value="0"/>
+          <div class="value"><span id="makeNuggetsVal">0</span></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="row">
+          <div class="label">Nuggets → Bars</div>
+          <div class="hint"><span id="nuggetsPerBar">5</span> nuggets per bar</div>
+        </div>
+        <div class="control">
+          <input id="makeBars" type="range" min="0" max="0" value="0"/>
+          <div class="value"><span id="makeBarsVal">0</span></div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="footer">
+        <div class="estimate">Estimated time: <span id="eta">0</span>s</div>
+        <button id="refineBtn" class="primary">Refine Selected</button>
+      </div>
+
+      <div id="toast" class="toast hidden"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
